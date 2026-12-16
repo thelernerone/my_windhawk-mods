@@ -6,7 +6,7 @@
 // @author          Tequila
 // @github          https://github.com/thelernerone
 // @include         windhawk.exe
-// @license         MIT
+// @license         MIT 
 // @compilerOptions -lbluetoothapis -lbthprops -lsetupapi -lcfgmgr32 -lgdi32 -luser32 -lshell32 -lole32 -luuid -lcomctl32 -lcomdlg32
 // ==/WindhawkMod==
 
